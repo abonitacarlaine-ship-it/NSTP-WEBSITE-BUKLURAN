@@ -1,0 +1,27 @@
+local_backend: true
+
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site_content"
+    label: "Website Content"
+    files:
+      - name: "events"
+        label: "Events List"
+        file: "data/events.json"
+        fields:
+          - name: "events"
+            label: "Upcoming & Past Events"
+            label_singular: "Event"
+            widget: "list"
+            fields:
+              - { label: "Event Title", name: "title", widget: "string" }
+              - { label: "Event Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+              - { label: "Location", name: "location", widget: "string", default: "Headstart Play and Daycare Center, Brgy. Bagong Silangan, Quezon City" }
+              - { label: "Event Photo", name: "image", widget: "image", required: false }
+              - { label: "Event Details", name: "description", widget: "text" }

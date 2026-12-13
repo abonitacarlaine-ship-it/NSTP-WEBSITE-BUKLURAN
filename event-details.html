@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Details — Headstart Play and Daycare Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="brand-logo" aria-label="Headstart Home">
+      <span class="logo-badge">HS</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="event-details.html" class="active">Event details</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </header>
+
+  <!-- Event Details Top Section -->
+  <section class="sky-gradient-section event-top">
+    <div class="container">
+      <h1 class="display-title center-heading">EVENT DETAILS</h1>
+      <div id="upcoming-events-list" class="dynamic-events-grid"></div>
+
+      <div class="details-grid">
+        <!-- Facebook Card Preview -->
+        <div class="detail-col">
+          <p class="small-caption">Click the Facebook for upcoming events!</p>
+          <a href="#volunteer-cta" class="fb-preview-card" title="View upcoming events">
+            <div class="fb-cover">
+              <span>Headstart Play and Learn Day Care Center — Bagong Silangan</span>
+            </div>
+            <div class="fb-body">
+              <div class="fb-avatar">HS</div>
+              <h3>Headstart Play and Learn Day Care Center</h3>
+              <p class="fb-stats">132 followers · 2 following · 15 posts</p>
+              <p class="fb-meta">Preschool · 📞 0945 582 1771</p>
+              <div class="fb-follow-btn">Follow</div>
+              <div class="fb-tabs">
+                <span>All</span>
+                <span>Photos</span>
+                <span>Reels</span>
+                <span>Events</span>
+                <span>Mentions</span>
+              </div>
+              <div class="fb-about">
+                <strong>Details</strong>
+                <p>☆ Not yet rated (0 reviews)</p>
+                <p>📍 Road 7 Cor. Road 8, Brgy. Bagong Silangan, Quezon City, Quezon City, Philippines, 1119</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Map Preview Column -->
+        <div class="detail-col map-col">
+          <div class="photo-slot map-box" data-label="Map / Location Preview (images/bukluran-map.jpg)"></div>
+          <a href="gallery.html" class="location-pin-link">
+            <span class="pin-icon">📍</span>
+            <div>
+              <small>Click the Map picture!</small>
+              <strong>WHERE?</strong>
+              <span>BUKLURAN HEADSTART</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer Task Section -->
+  <section class="sky-gradient-section task-section">
+    <div class="container">
+      <h2 class="display-title center-heading">VOLUNTEER TASK</h2>
+
+      <div class="task-cards-grid">
+        <article class="task-card">
+          <div class="photo-slot task-img" data-label="Technical Team Photo (images/tech-team.jpg)"></div>
+          <h3>TECHNICAL TEAM</h3>
+          <p>
+            Set up and check the sound system, microphone, projector, and other
+            equipment before and during the event
+          </p>
+        </article>
+
+        <article class="task-card">
+          <div class="photo-slot task-img" data-label="Speaker Photo (images/speaker.jpg)"></div>
+          <h3>SPEAKER</h3>
+          <p>
+            Has experience as a class reporter, program host, event speaker, and
+            school activity presenter, with confidence in speaking and explaining
+            topics clearly
+          </p>
+        </article>
+
+        <article class="task-card">
+          <div class="photo-slot task-img" data-label="Marshals / Ushers Photo (images/marshals.jpg)"></div>
+          <h3>MARSHALS/USHERS</h3>
+          <p>
+            Guide participants, assist with seating, manage the flow of people,
+            and help maintain order during the event
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Let's Come Together Section -->
+  <section id="volunteer-cta" class="split-section">
+    <div class="split-left sky-panel cta-left">
+      <h2 class="display-title section-heading">
+        LET'S COME<br />TOGETHER
+      </h2>
+      <a href="index.html#volunteer-section" class="btn-white-pill">Interested?</a>
+    </div>
+    <div class="split-right">
+      <div class="photo-slot tall-photo" data-label="Family Day Activity Photo (images/family-day.jpg)"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

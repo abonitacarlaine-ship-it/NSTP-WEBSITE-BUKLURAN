@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Headstart Play and Daycare Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="brand-logo" aria-label="Headstart Home">
+      <span class="logo-badge">HS</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="event-details.html">Event details</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-sky">
+    <div class="container hero-content">
+      <h1 class="display-title hero-strike">
+        HEADSTART PLAY AND<br />DAYCARE CENTER
+      </h1>
+
+      <div class="hero-meta-bar">
+        <p class="hero-tagline">LEARN, LAUGH, PLAY AND<br />GROW</p>
+        <p class="hero-address">
+          ROAD 7 COR. ROAD 8, BARANGAY. BAGONG<br />
+          SILANGAN, QUEZON CITY, PH 1119
+        </p>
+        <a href="#volunteer-section" class="btn-pill-light">VOLUNTEER!</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Center Campus Banner -->
+  <section class="full-photo-banner">
+    <div class="photo-slot banner-photo" data-label="Center Courtyard &amp; Painted Tires Photo (images/campus-yard.jpg)"></div>
+  </section>
+
+  <!-- What Is Headstart? Split Section -->
+  <section class="split-section">
+    <div class="split-left sky-panel">
+      <h2 class="display-title section-heading">WHAT IS<br />HEADSTART?</h2>
+      <p class="body-copy">
+        Headstart Play and Daycare Center is a friendly and welcoming community
+        that provides a safe and fun place for young children to learn, play, and
+        grow. It supports children through simple learning activities, creative
+        play, and social interaction with other kids. The center also helps parents by
+        providing a caring environment where children can develop their basic skills,
+        confidence, and good habits.
+      </p>
+    </div>
+    <div class="split-right">
+      <div class="photo-slot tall-photo" data-label="Blue Gate Photo (images/blue-gate.jpg)"></div>
+    </div>
+  </section>
+
+  <!-- Sign Up For Volunteer Split Section -->
+  <section id="volunteer-section" class="split-section volunteer-banner">
+    <div class="volunteer-bg photo-slot" data-label="Play Area Background Photo (images/tires-bg.jpg)"></div>
+    <div class="volunteer-overlay">
+      <div class="split-left volunteer-text-col">
+        <h2 class="display-title section-heading light-text">
+          SIGN UP FOR<br />VOLUNTEER
+        </h2>
+        <p class="body-copy light-text">
+          Fill up the form if you want to volunteer and check event details for other
+          information
+        </p>
+      </div>
+
+      <div class="split-right volunteer-form-col">
+        <form id="volunteerForm" class="volunteer-card">
+          <div class="form-group">
+            <label for="volunteerName">YOUR NAME</label>
+            <input type="text" id="volunteerName" name="name" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <span class="group-label">Choose your task</span>
+            <div class="task-options">
+              <label class="task-pill">
+                <input type="radio" name="task" value="Speaker" required />
+                <span>Speaker</span>
+              </label>
+              <label class="task-pill">
+                <input type="radio" name="task" value="Technical Team" />
+                <span>Technical Team</span>
+              </label>
+              <label class="task-pill">
+                <input type="radio" name="task" value="Marshals/Ushers" />
+                <span>Marshals/Ushers</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="volunteerExperience">Comment/share you experiences:</label>
+            <textarea id="volunteerExperience" name="experience" rows="4" placeholder="Share any relevant experience..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Thank You / Contacts Split Section -->
+  <section class="split-section">
+    <div class="split-left sky-panel contact-col">
+      <h2 class="display-title section-heading">THANK YOU!</h2>
+      <p class="sub-prompt">Click the button for contacts!</p>
+
+      <div class="contact-list">
+        <button type="button" class="contact-item" data-contact="Phone: 0945 582 1771 (from Facebook page)">
+          <span class="contact-icon phone-icon">📞</span>
+          <span class="contact-label">CONTACT NUMBER</span>
+        </button>
+
+        <a href="event-details.html" class="contact-item">
+          <span class="contact-icon fb-icon">f</span>
+          <span class="contact-label">FACEBOOK</span>
+        </a>
+
+        <button type="button" class="contact-item" data-contact="Email: headstart.daycare@example.com (update with real email)">
+          <span class="contact-icon mail-icon">✉️</span>
+          <span class="contact-label">GMAIL</span>
+        </button>
+      </div>
+
+      <p id="contactDetail" class="contact-detail"></p>
+
+      <a href="event-details.html" class="btn-small-pill">Get event details</a>
+    </div>
+
+    <div class="split-right">
+      <div class="photo-slot tall-photo" data-label="Center Courtyard Photo (images/campus-yard-2.jpg)"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
